@@ -1,0 +1,23 @@
+i860Xp
+Copyright (c) 2026 AgentiLoop.ai, a Logos InkPen LLC company.
+
+i860Xp is distributed under the MIT License (see LICENSE).
+
+The processor follows Intel's own documentation. Parts of it have been rewritten from those
+documents; Documentation/ records which, and what has not been established about the rest.
+The Intel documents are:
+
+  - "i860 Microprocessor Programmer's Reference Manual", Intel Corporation,
+    order number 240329-003, December 1989. The comments cite it by section,
+    table and figure.
+  - The May 1991 edition of the same manual, used as a second source where the
+    1989 scan is damaged or its wording ambiguous.
+  - "i860 XP Microprocessor Data Book", Intel Corporation, order number 240874-001,
+    May 1991.
+
+Documentation/ records, file by file, which rule came from which page, including
+the tables that had to be read as page geometry because the scan defeats text
+extraction, and Verification.md records how each rule was checked: the manual's
+own example programs, Appendix D's per-instruction columns, an instruction fuzz,
+and a four-way headless boot of two operating systems on real NeXT hardware
+images.
