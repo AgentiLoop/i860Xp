@@ -1,3 +1,11 @@
+// Upstream credit: Jason Eckhardt wrote the original i860 emulator used by Previous;
+// Simon Schubiger made its Previous/NeXTdimension changes. These credits are stated in
+// Previous r1901, src/dimension/i860.cpp:7-14, and preserved with the original license
+// notice in this package's NOTICE and LICENSE. They are not a claim that every routine
+// in this Swift implementation was copied from that file; per-routine origin remains
+// limited to the evidence in Documentation/. The Intel references below remain applicable.
+// Upstream: https://svn.code.sf.net/p/previous/code/!svn/bc/1901/trunk/src/dimension/i860.cpp
+//
 // Processor value: the i860Xp state model, its public interface (register subscripts,
 // reset, run, cycle, debugger fetch, state comparison) and the short names the per-unit files
 // use to reach each other.
